@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>تركيب الكمبيوتر | Station PC</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header">
+        <div class="container">
+            <h1 class="logo"><a href="index.html">Station PC</a></h1>
+            <nav class="nav">
+                <a href="index.html">الرئيسية</a>
+                <a href="guides.html">تركيب الكمبيوتر</a>
+                           <a href="news.html" class="active">أخبار التقنية</a>
+                <a href="about.html" class="active">عن الموقع</a>
+            </nav>
+        </div>
+    </header>
+<header class="header">
+  <h1>تركيب الكمبيوتر خطوة بخطوة</h1>
+  <p>شرح تفصيلي لتركيب الكمبيوتر قطعة قطعة مع توضيح جميع الكيابل</p>
+</header>
+
+<section class="content">
+
+  <div class="step">
+    <h2>1- المعالج (CPU)</h2>
+    <ul>
+      <li>فتح ذراع سوكيت المعالج في اللوحة الأم</li>
+      <li>مطابقة السهم الذهبي مع السهم الموجود في السوكيت</li>
+      <li>إنزال المعالج بدون ضغط</li>
+      <li>إغلاق الذراع لتثبيت المعالج</li>
+    </ul>
+  </div>
+
+  <div class="step">
+    <h2>2- الذاكرة (RAM)</h2>
+    <ul>
+      <li>استخدام المنافذ الصحيحة غالباً A2 و B2</li>
+      <li>فتح أقفال الرام</li>
+      <li>الضغط حتى يتم التثبيت بالكامل</li>
+    </ul>
+  </div>
+
+  <div class="step">
+    <h2>3- المشتت الحراري والمعجون</h2>
+    <ul>
+      <li>وضع كمية صغيرة من المعجون بحجم حبة البازلاء</li>
+      <li>تثبيت المشتت بإحكام</li>
+      <li>توصيل كيبل المروحة في منفذ CPU_FAN</li>
+    </ul>
+  </div>
+
+  <div class="step">
+    <h2>4- تثبيت اللوحة الأم داخل الكيس</h2>
+    <ul>
+      <li>تركيب مسامير الرفع داخل الكيس</li>
+      <li>وضع اللوحة الأم وتثبيتها بالبراغي</li>
+      <li>عدم الشد الزائد على البراغي</li>
+    </ul>
+  </div>
+
+  <div class="step">
+    <h2>5- مزود الطاقة</h2>
+    <ul>
+      <li>تثبيت مزود الطاقة داخل الكيس</li>
+      <li>توجيه المروحة للأسفل إذا وُجدت فتحات تهوية</li>
+    </ul>
+
+    <table>
+      <tr>
+        <th>الكيبل</th>
+        <th>مكان التوصيل</th>
+      </tr>
+      <tr>
+        <td>24 Pin</td>
+        <td>اللوحة الأم</td>
+      </tr>
+      <tr>
+        <td>8 Pin CPU</td>
+        <td>أعلى اللوحة الأم</td>
+      </tr>
+      <tr>
+        <td>PCIe</td>
+        <td>كرت الشاشة</td>
+      </tr>
+      <tr>
+        <td>SATA Power</td>
+        <td>أقراص التخزين</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="step">
+    <h2>6- وحدات التخزين</h2>
+    <ul>
+      <li>توصيل كيبل SATA Data من اللوحة الأم</li>
+      <li>توصيل كيبل SATA Power من مزود الطاقة</li>
+    </ul>
+  </div>
+
+  <div class="step">
+    <h2>7- كرت الشاشة</h2>
+    <ul>
+      <li>تركيبه في منفذ PCIe x16</li>
+      <li>تثبيته بالبراغي</li>
+      <li>توصيل كيابل الطاقة الخاصة به</li>
+    </ul>
+  </div>
+
+  <div class="step">
+    <h2>8- كيابل الواجهة الأمامية</h2>
+    <ul>
+      <li>PWR SW لتشغيل الجهاز</li>
+      <li>RESET لإعادة التشغيل</li>
+      <li>HDD LED لمؤشر التخزين</li>
+      <li>POWER LED لمؤشر التشغيل</li>
+    </ul>
+  </div>
+
+  <div class="step">
+    <h2>9- منافذ USB والصوت الأمامية</h2>
+    <ul>
+      <li>توصيل USB في منفذ USB HEADER</li>
+      <li>توصيل الصوت في منفذ HD AUDIO</li>
+    </ul>
+  </div>
+
+  <div class="step">
+    <h2>10- مراوح الكيس</h2>
+    <ul>
+      <li>توصيل المراوح في منافذ SYS_FAN</li>
+      <li>أو توصيلها مباشرة بمزود الطاقة</li>
+    </ul>
+  </div>
+
+  <div class="step success">
+    <h2>التشغيل الأول</h2>
+    <p>
+      تأكد من توصيل الشاشة بكرت الشاشة وليس اللوحة الأم.
+      في حال عدم التشغيل راجع توصيل الرام وكيبل المعالج.
+    </p>
+  </div>
+
+</section>
+
+<footer class="footer">
+  <p>جميع الحقوق محفوظة لموقع Station PC</p>
+</footer>
+
+</body>
+</html>

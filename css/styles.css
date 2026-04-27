@@ -1,0 +1,532 @@
+/* ---------------------------------- */
+/* Station PC - Dark Mode CSS */
+/* ---------------------------------- */
+
+/* متغيرات CSS لسهولة التعديل على الألوان */
+:root {
+    --color-primary: #00bcd4; /* لون التمييز - سماوي/فيروزي */
+    --color-secondary: #ff9800; /* لون ثانوي */
+    --color-dark: #121212; /* الخلفية الرئيسية */
+    --color-surface: #1e1e1e; /* خلفية الكروت والعناصر */
+    --color-text-light: #e0e0e0; /* لون النص الفاتح */
+    --color-text-dim: #a0a0a0; /* لون النص الثانوي */
+    --color-border: #333333; /* لون الحدود */
+    --font-family-primary: 'Cairo', sans-serif;
+    --spacing-unit: 16px;
+}
+
+/* إعادة تعيين بسيطة */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family-primary);
+    background-color: var(--color-dark);
+    color: var(--color-text-light);
+    line-height: 1.6;
+    direction: rtl; /* دعم اللغة العربية */
+}
+
+/* تنسيق الحاوية الأساسية */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-unit);
+}
+
+a {
+    color: var(--color-primary);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: var(--color-secondary);
+}
+
+/* ---------------------------------- */
+/* الهيدر (Header) */
+/* ---------------------------------- */
+.header {
+    background-color: var(--color-surface);
+    border-bottom: 1px solid var(--color-border);
+    padding: var(--spacing-unit) 0;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+.nav a {
+    margin-right: var(--spacing-unit);
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--color-text-light);
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.nav a:hover, .nav a.active {
+    background-color: rgba(255, 255, 255, 0.08);
+    color: var(--color-primary);
+}
+
+/* ---------------------------------- */
+/* المحتوى الرئيسي (Main Content) */
+/* ---------------------------------- */
+.main-content {
+    padding: calc(2 * var(--spacing-unit)) 0;
+    min-height: 70vh;
+}
+
+/* قسم الترحيب (Hero Section) */
+.hero {
+    background: linear-gradient(135deg, var(--color-surface), #2a2a2a);
+    padding: calc(3 * var(--spacing-unit));
+    border-radius: 10px;
+    margin-bottom: calc(3 * var(--spacing-unit));
+    text-align: center;
+}
+
+.hero h2 {
+    color: var(--color-primary);
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: var(--color-text-dim);
+    font-size: 1.1rem;
+}
+
+/* قسم الأخبار (Latest News) */
+.latest-news h3 {
+    font-size: 1.8rem;
+    margin-bottom: calc(2 * var(--spacing-unit));
+    border-right: 4px solid var(--color-primary);
+    padding-right: 10px;
+}
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: calc(2 * var(--spacing-unit));
+}
+
+/* بطاقة الخبر (News Card) */
+.news-card {
+    background-color: var(--color-surface);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.news-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+.news-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+    padding: var(--spacing-unit);
+}
+
+.card-content h4 {
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+}
+
+.card-content p {
+    color: var(--color-text-dim);
+    font-size: 0.9rem;
+    margin-bottom: var(--spacing-unit);
+}
+
+.read-more {
+    display: inline-block;
+    color: var(--color-secondary);
+    font-weight: 700;
+    padding: 5px 0;
+}
+
+/* ---------------------------------- */
+/* صفحة تفاصيل الخبر (Post Detail) */
+/* ---------------------------------- */
+.post-detail h2 {
+    font-size: 2.2rem;
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-unit);
+    padding-bottom: 5px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.post-meta {
+    color: var(--color-secondary);
+    font-size: 0.9rem;
+    margin-bottom: calc(2 * var(--spacing-unit));
+}
+
+.post-image-main {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: calc(2 * var(--spacing-unit));
+}
+
+.post-full-text p {
+    margin-bottom: var(--spacing-unit);
+    font-size: 1.1rem;
+    color: var(--color-text-light);
+}
+
+.back-to-home {
+    display: inline-block;
+    margin-top: calc(3 * var(--spacing-unit));
+    font-size: 1rem;
+    padding: 10px 15px;
+    border: 1px solid var(--color-primary);
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.back-to-home:hover {
+    background-color: var(--color-primary);
+    color: var(--color-dark);
+}
+
+/* ---------------------------------- */
+/* صفحات عن الموقع وتواصل (General Pages) */
+/* ---------------------------------- */
+.page-content h2 {
+    font-size: 2rem;
+    color: var(--color-primary);
+    margin-bottom: calc(2 * var(--spacing-unit));
+}
+
+.intro-paragraph {
+    font-size: 1.1rem;
+    margin-bottom: calc(3 * var(--spacing-unit));
+    padding: var(--spacing-unit);
+    background-color: var(--color-surface);
+    border-right: 5px solid var(--color-secondary);
+    border-radius: 5px;
+}
+
+/* صفحة عن الموقع */
+.mission, .team {
+    margin-bottom: calc(3 * var(--spacing-unit));
+}
+
+.mission h3, .team h3 {
+    font-size: 1.5rem;
+    color: var(--color-secondary);
+    margin-bottom: var(--spacing-unit);
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: calc(2 * var(--spacing-unit));
+}
+
+.feature-item {
+    background-color: var(--color-surface);
+    padding: calc(1.5 * var(--spacing-unit));
+    border-radius: 8px;
+    border-top: 4px solid var(--color-primary);
+}
+
+.feature-item h4 {
+    color: var(--color-text-light);
+    margin-bottom: 8px;
+    font-size: 1.2rem;
+}
+
+.team-member {
+    background-color: var(--color-surface);
+    padding: var(--spacing-unit);
+    border-radius: 5px;
+    border-right: 3px solid var(--color-primary);
+    margin-bottom: var(--spacing-unit);
+}
+
+/* صفحة تواصل */
+.contact-flex {
+    display: flex;
+    gap: calc(3 * var(--spacing-unit));
+    flex-wrap: wrap;
+}
+
+.contact-form-container, .contact-info {
+    flex: 1;
+    min-width: 300px;
+    background-color: var(--color-surface);
+    padding: calc(2 * var(--spacing-unit));
+    border-radius: 8px;
+}
+
+.contact-form h3, .contact-info h3 {
+    color: var(--color-secondary);
+    margin-bottom: calc(1.5 * var(--spacing-unit));
+    font-size: 1.3rem;
+}
+
+.form-group {
+    margin-bottom: var(--spacing-unit);
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: var(--color-text-dim);
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+    background-color: var(--color-dark);
+    color: var(--color-text-light);
+    font-family: inherit;
+}
+
+.button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 700;
+    transition: background-color 0.3s;
+}
+
+.button.primary {
+    background-color: var(--color-primary);
+    color: var(--color-dark);
+}
+
+.button.primary:hover {
+    background-color: var(--color-secondary);
+}
+
+.note {
+    font-size: 0.8rem;
+    color: var(--color-text-dim);
+    margin-top: var(--spacing-unit);
+    padding-right: 10px;
+    border-right: 3px solid var(--color-secondary);
+}
+
+.social-links-list a {
+    display: block;
+    padding: 10px 0;
+    border-bottom: 1px dashed var(--color-border);
+    color: var(--color-text-light);
+}
+
+.social-links-list a:hover {
+    color: var(--color-primary);
+    padding-right: 5px;
+}
+
+/* ---------------------------------- */
+/* الفوتر (Footer) */
+/* ---------------------------------- */
+.footer {
+    background-color: var(--color-surface);
+    border-top: 1px solid var(--color-border);
+    padding: var(--spacing-unit) 0;
+    text-align: center;
+    color: var(--color-text-dim);
+    margin-top: calc(3 * var(--spacing-unit));
+}
+
+.footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer p {
+    font-size: 0.9rem;
+}
+
+.footer .social-links a {
+    margin-left: var(--spacing-unit);
+    color: var(--color-text-dim);
+}
+
+/* ---------------------------------- */
+/* استجابة الجوال (Media Queries) */
+/* ---------------------------------- */
+@media (max-width: 768px) {
+    .header .container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .nav {
+        margin-top: var(--spacing-unit);
+    }
+    
+    .nav a {
+        display: block;
+        margin: 5px 0;
+    }
+
+    .hero h2 {
+        font-size: 2rem;
+    }
+
+    .news-grid {
+        grid-template-columns: 1fr; /* عمود واحد في الجوال */
+    }
+
+    .footer .container {
+        flex-direction: column;
+    }
+
+    .footer p {
+        margin-bottom: 10px;
+    }
+
+    .contact-flex {
+        flex-direction: column;
+    }
+}
+body {
+  background-color: #0f0f0f;
+  color: #ffffff;
+  font-family: Tahoma, Arial, sans-serif;
+  margin: 0;
+}
+
+.header {
+  background-color: #1b1b1b;
+  padding: 30px;
+  text-align: center;
+}
+
+.content {
+  padding: 25px;
+}
+
+.step {
+  background-color: #1a1a1a;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-right: 4px solid #00bcd4;
+}
+
+.step h2 {
+  color: #00e5ff;
+  margin-bottom: 10px;
+}
+
+.step ul {
+  line-height: 1.9;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th, td {
+  border: 1px solid #333;
+  padding: 10px;
+  text-align: center;
+}
+
+.success {
+  border-right-color: #4caf50;
+}
+
+.footer {
+  background-color: #111;
+  color: #aaa;
+  text-align: center;
+  padding: 15px;
+}
+/* تنسيق شريط التنقل بالكامل */
+nav {
+    display: flex;
+    justify-content: flex-end; /* لجعل القائمة جهة اليسار مثل الصور */
+    gap: 15px; /* مسافة بين كل خانة والثانية */
+    margin-top: 10px;
+}
+
+/* تنسيق الخانات (الروابط) */
+nav a {
+    text-decoration: none;
+    color: #00d4ff; /* لون النص السماوي المضيء */
+    background-color: rgba(255, 255, 255, 0.1); /* خلفية شفافة خفيفة */
+    padding: 8px 18px;
+    border-radius: 8px; /* زوايا منحنية مثل الصورة 3 */
+    font-weight: bold;
+    transition: 0.3s;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* عند مرور الماوس على الخانة */
+nav a:hover {
+    background-color: #00d4ff;
+    color: #000; /* يتحول النص للأسود عند التحديد */
+}header {
+    display: flex;
+    justify-content: space-between; /* الشعار يمين والروابط يسار */
+    align-items: center;
+    padding: 20px 5%;
+    background-color: #111;
+}/* تنظيم الهيدر: الشعار يمين والروابط يسار */
+header {
+    display: flex;
+    justify-content: space-between; /* يوزع العناصر على الأطراف */
+    align-items: center;
+    padding: 20px 5%; /* يعطي مساحة من الأطراف ومن فوق */
+    background-color: #111;
+    border-bottom: 1px solid #333;
+}
+
+/* تنسيق الروابط لتصبح "خانات" متباعدة */
+nav {
+    display: flex;
+    gap: 15px; /* يترك مسافة 15 بكسل بين كل كلمة والثانية */
+}
+
+nav a {
+    text-decoration: none;
+    color: #00d4ff; /* لون سماوي مضيء */
+    background-color: rgba(255, 255, 255, 0.05); /* خلفية خفيفة جداً */
+    padding: 10px 20px;
+    border-radius: 8px; /* زوايا منحنية */
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #00d4ff;
+    color: #000;
+}
